@@ -1,0 +1,6 @@
+opencv-python
+mediapipe
+paho-mqtt
+requests
+numpy
+flask

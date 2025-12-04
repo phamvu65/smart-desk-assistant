@@ -1,0 +1,16 @@
+# Bỏ qua môi trường ảo
+venv/
+env/
+
+# Bỏ qua file rác khi chạy code Python (quan trọng)
+__pycache__/
+*.pyc
+
+# Bỏ qua dữ liệu sinh ra khi chạy (logs, ảnh)
+logs/
+thumbs/
+
+# Bỏ qua file cấu hình máy cá nhân (nếu có)
+.vscode/
+.idea/
+.DS_Store
